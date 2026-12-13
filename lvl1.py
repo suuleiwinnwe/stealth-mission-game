@@ -1,3 +1,4 @@
+# Made by Eliott Edeki
 import tkinter 
 import time
 
